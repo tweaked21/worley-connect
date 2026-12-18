@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Worley;Randy;;;
+FN:Randy Worley
+ORG:Worley Designs Co
+TITLE:Owner
+TEL;TYPE=WORK,VOICE:+12397890757
+EMAIL;TYPE=INTERNET,WORK:worleydesignco@gmail.com
+URL:https://worleydesigns.com
+ADR;TYPE=WORK:;;;Fort Myers;FL;;USA
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/worleydesignsco/
+NOTE:Custom Laser Engraving and 3D Printing
+END:VCARD
